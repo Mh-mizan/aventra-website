@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Aventra Labs</title>
+<meta name="claude:search" content="Website for Aventra Labs, a small iPhone app studio. A drag-to-spin swarm of light turns into a QR code, a book and an eclipse. Visitors design a working QR poster, build a pop-up story, and hold to breathe a noisy phone into calm. Dark cinematic page lit in blue, orange and moonlight. Also called a company site, app landing page or studio portfolio.">
+<meta name="description" content="Aventra Labs makes QR Maker, NovelAI and LessPhone for iPhone. Design a QR poster, build a story and quiet a noisy phone right on this page.">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#07070c">
+<link rel="canonical" href="https://aventralabsltd.com/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://aventralabsltd.com/"><meta property="og:title" content="Aventra Labs"><meta property="og:description" content="Good ideas, pocket size. Three iPhone apps you can play with right on the page."><meta property="og:image" content="https://aventralabsltd.com/img/share.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Aventra Labs"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="preload" href="fonts/syne-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="base.css"><link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="scenes/novel.css"><link rel="stylesheet" href="scenes/less.css"><link rel="stylesheet" href="scenes/qr.css">
+</head><body>
+<div class="room" aria-hidden="true"></div>
+<header><a class="logo" href="#top"><img src="img/logo-mark-dark.svg" width="174" height="150" alt="Aventra Labs"><span aria-hidden="true">Aventra Labs</span></a><nav aria-label="Main"><a href="#qrmaker">QR Maker</a><a href="#novelai">NovelAI</a><a href="#lessphone">LessPhone</a><a class="keep" href="#support">Support</a></nav></header>
+<main id="top">
+<section class="hero"><canvas id="swarm" aria-label="A swarm of light that forms a QR code, a book and an eclipse. Drag to spin it."></canvas>
+<div class="say"><h1>Good ideas, pocket size.</h1><p id="line" role="status"></p><a class="btn" id="meet" href="#qrmaker"></a></div>
+<div class="pick" id="pick" role="group" aria-label="Choose an app"></div><p class="hint">Drag to spin. Tap to scatter.</p></section>
+<div id="apps"></div>
+<section class="last"><h2>Which one goes in your pocket?</h2><div class="trio" id="trio"></div></section>
+<section class="wrap help" id="support"><div><h2>Need help? Email us.</h2><p>Tell us which app you use, your iPhone model and what happened. A screenshot helps a lot.</p><a class="mail" href="mailto:info@aventralabsltd.com">info@aventralabsltd.com</a></div><div>
+<details open><summary>How do I cancel a subscription?</summary><p>On your iPhone, open Settings, tap your name, then Subscriptions. Choose the app and tap Cancel at least 24 hours before the current period ends. Deleting the app does not cancel it.</p></details>
+<details><summary>How do I ask for a refund?</summary><p>Apple handles App Store refunds. Sign in at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>, choose the purchase and send your request.</p></details>
+<details><summary>Can QR Maker restyle a code I already have?</summary><p>Yes. Scan it with QR Decorator, then change its colors, dots and eyes.</p></details>
+<details><summary>NovelAI would not write my idea. Why?</summary><p>Some words or themes trigger safety limits. Try a shorter, clearer prompt.</p></details>
+<details><summary>Does LessPhone replace my Home Screen?</summary><p>No. It works through widgets on your Home Screen, so your iPhone still works as normal.</p></details>
+<details><summary>Are the apps on Android?</summary><p>No. All three are for iPhone.</p></details></div></section>
+</main>
+<footer class="wrap"><div class="sign"><a class="logo" href="#top"><img src="img/logo-mark-dark.svg" width="174" height="150" alt="Aventra Labs"><span aria-hidden="true">Aventra Labs</span></a><p>© 2026 Aventra Labs Limited. All rights reserved.</p></div><div id="pol"></div><p>Ratings are from the US App Store on 25 December 2026. Prices are for the US and can differ in your country. Subscriptions renew automatically until you cancel. Apple, App Store and iPhone are trademarks of Apple Inc. QR Code is a registered trademark of DENSO WAVE INCORPORATED.</p></footer>
+<script src="qrcode.js"></script><script src="hero.js"></script>
+<script src="scenes/novel.js"></script><script src="scenes/less.js"></script><script src="scenes/qr.js"></script>
+<script src="site.js"></script>
+</body></html>
